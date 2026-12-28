@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BodyManagerのサポート・お問い合わせページです。">
+  <title>サポート・お問い合わせ | BodyManager</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202522;
+      --muted: #68716b;
+      --line: #e3e8e4;
+      --accent: #315f49;
+      --surface: #f6f8f6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
+        "Hiragino Sans", "Noto Sans JP", sans-serif;
+      line-height: 1.8;
+    }
+    main {
+      width: min(760px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 64px 0 56px;
+    }
+    header { margin-bottom: 42px; }
+    .brand {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: clamp(28px, 5vw, 38px); line-height: 1.35; margin: 0 0 14px; }
+    .lead { color: var(--muted); margin: 0; }
+    section { border-top: 1px solid var(--line); padding: 28px 0; }
+    h2 { font-size: 19px; margin: 0 0 12px; }
+    p { margin: 0 0 12px; }
+    .contact {
+      margin-top: 18px;
+      padding: 22px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    .email {
+      display: inline-block;
+      margin-top: 8px;
+      color: var(--accent);
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--line);
+      padding-top: 22px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { margin-right: 18px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">DAWGWORKS</div>
+      <h1>サポート・お問い合わせ</h1>
+      <p class="lead">BodyManagerをご利用いただきありがとうございます。アプリに関するご質問、不具合の報告、ご要望はメールにてお問い合わせください。</p>
+    </header>
+
+    <section>
+      <h2>お問い合わせ</h2>
+      <p>お問い合わせの際は、内容をできるだけ具体的にお知らせください。不具合については、発生した操作や表示された内容を記載いただくと、状況を把握しやすくなります。</p>
+      <div class="contact">
+        <p><strong>メールでのお問い合わせ</strong></p>
+        <a class="email" href="mailto:kumakumaakiaki@gmail.com">kumakumaaki@gmail.com</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>お問い合わせ時のお願い</h2>
+      <p>不具合の報告には、可能な範囲で次の情報を添えてください。</p>
+      <ul>
+        <li>ご利用の端末とiOSのバージョン</li>
+        <li>BodyManagerのバージョン</li>
+        <li>発生した操作と症状</li>
+        <li>エラーメッセージが表示された場合は、その内容</li>
+      </ul>
+      <p>パスワード、認証コード、その他の重要な個人情報はメールに記載しないでください。</p>
+    </section>
+
+    <section>
+      <h2>よくある確認事項</h2>
+      <p><strong>HealthKitのデータが表示されません。</strong><br>
+      iPhoneの「設定」または「ヘルスケア」アプリで、BodyManagerに許可されているデータ項目をご確認ください。BodyManager側の外部連携設定もご確認ください。</p>
+      <p><strong>記録内容について問い合わせたい場合</strong><br>
+      食事・栄養・体重など、該当する記録の種類と発生している状況をお知らせください。</p>
+    </section>
+
+    <footer>
+      <a href="/">DawgWorks ホーム</a>
+      <a href="/apps/bodymanager/index.html">BodyManager</a>
+      <a href="/privacy/bodymanager.html">プライバシーポリシー</a>
+      <p>© DawgWorks</p>
+    </footer>
+  </main>
+</body>
+</html>
